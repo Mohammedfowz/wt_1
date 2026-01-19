@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decorative Webpage Form</title>
+    <style>
+        /* Body styling and scrollbar */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            overflow-y: scroll; /* vertical scrollbar */
+        }
+
+        /* Container for the form */
+        .form-container {
+            max-width: 600px;
+            background-color: #ffffff;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #343a40;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #495057;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ced4da;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        /* Decorative image styling */
+        img {
+            display: block;
+            margin: 0 auto 20px;
+            max-width: 100%;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <img src="images (1).jpg" alt="Decorative Image">
+
+        <h1>Student Registration Form</h1>
+
+        <form action="form.php" method="post">
+            <label>Enter Your Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Enter Your Roll Number:</label>
+            <input type="number" name="roll" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+
+            <label>Select Gender:</label>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other<br><br>
+
+            <label>Enter Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <label>Select Semester:</label>
+            <select name="semester" required>
+                <option value="">--Select Semester--</option>
+                <option value="1">1st Semester</option>
+                <option value="2">2nd Semester</option>
+                <option value="3">3rd Semester</option>
+                <option value="4">4th Semester</option>
+            </select>
+
+            <label>Select Course:</label>
+            <input type="radio" name="course" value="CE" required> CE
+            <input type="radio" name="course" value="EXTC"> EXTC
+            <input type="radio" name="course" value="AIML"> AIML
+            <input type="radio" name="course" value="AIDS"> AIDS<br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
